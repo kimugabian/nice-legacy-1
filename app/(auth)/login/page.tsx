@@ -13,9 +13,9 @@ export default async function LoginPage() {
       select: { role: true },
     });
 
-    if (user?.role === "ADMIN") redirect("/admin");
-    if (user?.role === "TEACHER") redirect("/teacher");
-    redirect("/student");
+    if (user?.role === "ADMIN") redirect("/dashboard/admin");
+    if (user?.role === "TEACHER") redirect("/dashboard/teacher");
+    redirect("/dashboard/student");
   }
 
   return <LoginForm />;
